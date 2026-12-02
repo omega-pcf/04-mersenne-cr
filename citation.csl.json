@@ -1,7 +1,7 @@
 [
   {
     "id": "boyer-1951",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "C. B.",
@@ -24,7 +24,7 @@
   },
   {
     "id": "acevedo-2020",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "Y. A.",
@@ -47,7 +47,7 @@
   },
   {
     "id": "acevedo-2021",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "Y. A.",
@@ -74,7 +74,7 @@
   },
   {
     "id": "connes-consani-site",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "A.",
@@ -102,7 +102,7 @@
   },
   {
     "id": "dirichlet",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "P. G. L.",
@@ -122,7 +122,7 @@
   },
   {
     "id": "gelfond",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "A. O.",
@@ -156,12 +156,19 @@
     ],
     "title": "The Great Internet Mersenne Prime Search (GIMPS)",
     "container-title": "PrimeNet",
-    "issued": { "date-parts": [[1996, 1]] },
+    "issued": {
+      "date-parts": [
+        [
+          1996,
+          1
+        ]
+      ]
+    },
     "URL": "https://www.mersenne.org/primes/"
   },
   {
     "id": "godel-1931",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "K.",
@@ -224,7 +231,7 @@
   },
   {
     "id": "lehmer",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "D. H.",
@@ -270,7 +277,7 @@
   },
   {
     "id": "manin-1995",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "Y. I.",
@@ -291,7 +298,7 @@
   },
   {
     "id": "mathlib",
-    "type": "article",
+    "type": "paper-conference",
     "author": [
       {
         "family": "The Mathlib Community"
@@ -303,7 +310,7 @@
   },
   {
     "id": "schneider",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "T.",
@@ -346,7 +353,7 @@
   },
   {
     "id": "tits-1957",
-    "type": "article",
+    "type": "paper-conference",
     "author": [
       {
         "given": "J.",
@@ -368,7 +375,7 @@
   },
   {
     "id": "santos-vitruvio",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "G. C.",
@@ -410,7 +417,7 @@
   },
   {
     "id": "weil-1940",
-    "type": "article",
+    "type": "article-journal",
     "author": [
       {
         "given": "A.",

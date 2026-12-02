@@ -4,7 +4,7 @@ title: Simultaneous identities of the golden ratio and Euler's identity,
   formally verified in Lean 4 over the known Mersenne prime exponents
 type: software
 version: 0.4.0
-date-released: 2026-11-29
+date-released: 2026-12-02
 authors:
   - family-names: González García
     given-names: Jorge Armando
@@ -239,7 +239,7 @@ references:
     title: The Lean Mathematical Library
     journal: Proceedings of CPP 2020
     start: "367"
-    type: article
+    type: conference-paper
   - authors:
       - family-names: Schneider
         given-names: T.
@@ -275,7 +275,7 @@ references:
     publisher:
       name: Établissement Ceuterick
     start: "261"
-    type: article
+    type: conference-paper
   - authors:
       - family-names: dos Santos
         given-names: G. C.
