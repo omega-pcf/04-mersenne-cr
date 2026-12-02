@@ -10,3 +10,15 @@ dependencies = [
     "numpy>=1.26.0",
     "scipy>=1.11.0",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -p no:cacheprovider"
+markers = [
+    "slow: marks tests that take >10 s (deselect with '-m \"not slow\"')",
+]
