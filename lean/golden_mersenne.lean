@@ -4,9 +4,10 @@
   ───────────────────────────────────────────────────────────────────────────
   Formal Lean 4 verification of the paper
 
-    "Simultaneous identities of the golden ratio and Euler's identity,
-     formally verified in Lean 4 over the known Mersenne prime
-     exponents"
+    "Simultaneous identities of the golden ratio and Euler's identity
+     over the known Mersenne prime exponents, with derivations
+     certified in Lean 4 and every numerical claim recomputed by a
+     test"
 
     J. A. González, V. M. González García, I. M. Dressler Pérez,
     L. M. García Ordóñez

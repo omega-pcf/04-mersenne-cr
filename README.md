@@ -1,4 +1,4 @@
-# Simultaneous Identities of the Golden Ratio and Euler's Identity, Formally Verified in Lean 4 over the Known Mersenne Prime Exponents
+# Simultaneous Identities of the Golden Ratio and Euler's Identity over the Known Mersenne Prime Exponents, with Derivations Certified in Lean 4 and Every Numerical Claim Recomputed by a Test
 
 <!-- selfcite:begin id="badge" -->
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21681394.svg)](https://doi.org/10.5281/zenodo.21681394)
@@ -24,12 +24,12 @@ We present a sustained study of a single object followed across representations,
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents*. Preprint. DOI: [10.5281/zenodo.21681394](https://doi.org/10.5281/zenodo.21681394).
+González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *Simultaneous identities of the golden ratio and Euler's identity over the known Mersenne prime exponents, with derivations certified in Lean 4 and every numerical claim recomputed by a test*. Preprint. DOI: [10.5281/zenodo.21681394](https://doi.org/10.5281/zenodo.21681394).
 
 ```bibtex
 @article{Gonzalez2026MersenneCR,
   author  = {González García, J. A. and González García, V. M. and Dressler Pérez, I. M. and García Ordóñez, L. M.},
-  title   = {Simultaneous identities of the golden ratio and Euler's identity, formally verified in Lean 4 over the known Mersenne prime exponents},
+  title   = {Simultaneous identities of the golden ratio and Euler's identity over the known Mersenne prime exponents, with derivations certified in Lean 4 and every numerical claim recomputed by a test},
   journal = {Preprint},
   year    = {2026},
   doi     = {10.5281/zenodo.21681394},
@@ -60,7 +60,7 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 ### Formal Verification (`lean/`)
 
-- **`lean/golden_mersenne.lean`**: Single self-contained Lean 4 proof file (<!-- counts:begin id="lean-lines" -->1602<!-- counts:end id="lean-lines" --> lines, <!-- counts:begin id="lean-sorry" -->0<!-- counts:end id="lean-sorry" --> sorry). Built against Mathlib4 (Lean toolchain `v4.28.0`). Imports only Mathlib. Proves the twelve identities, the central clause 3φ^{σ(p)}=2^p, and the Fibonacci splitting.
+- **`lean/golden_mersenne.lean`**: Single self-contained Lean 4 proof file (<!-- counts:begin id="lean-lines" -->1603<!-- counts:end id="lean-lines" --> lines, <!-- counts:begin id="lean-sorry" -->0<!-- counts:end id="lean-sorry" --> sorry). Built against Mathlib4 (Lean toolchain `v4.28.0`). Imports only Mathlib. Proves the twelve identities, the central clause 3φ^{σ(p)}=2^p, and the Fibonacci splitting.
 - **`lean/lakefile.toml`**: Lake build configuration with Mathlib dependency.
 - **`lean/lean-toolchain`**: Lean toolchain version.
 
