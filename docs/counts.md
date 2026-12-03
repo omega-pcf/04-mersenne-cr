@@ -7,7 +7,7 @@
 
 | counter | value | measured from | quoted in |
 |---|---:|---|---|
-| `lean.lines` | 1603 | lines of `lean/golden_mersenne.lean` | `README.md` (`lean-lines`) |
+| `lean.lines` | 1601 | lines of `lean/golden_mersenne.lean` | `README.md` (`lean-lines`) |
 | `lean.theorems` | 86 | declarations in `lean/golden_mersenne.lean` (comments stripped) | — |
 | `lean.axioms` | 45 | axioms in `lean/golden_mersenne.lean` (comments stripped) | — |
 | `lean.sorry` | 0 | `sorry` in `lean/golden_mersenne.lean` (comments stripped) | `README.md` (`lean-sorry`) |
