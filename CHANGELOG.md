@@ -1,5 +1,36 @@
 # Changelog
 
+## [0.5.0](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.4.0...v0.5.0) (2026-12-04)
+
+### Features
+
+* **build:** add pnpm run build:cleanup for on-demand artifact purging ([e143811](https://github.com/omega-pcf/04-mersenne-cr/commit/e1438112f0d399ea1cc2b588cdb88c2e8eeb48ad))
+* **build:** date the document by the last change to its sources ([c3a72bf](https://github.com/omega-pcf/04-mersenne-cr/commit/c3a72bf15fe3e147eb8047feaff184baf97fe8aa))
+* **build:** derive the dev identifier from the source content ([0402453](https://github.com/omega-pcf/04-mersenne-cr/commit/0402453f17bafd60aa2b75b4e70949e25d73e9f2))
+* **build:** derive the epoch from the source content ([192d35f](https://github.com/omega-pcf/04-mersenne-cr/commit/192d35f609329514851954f712c47f2eefb7b589))
+* **build:** extend build:cleanup to the derived release files ([daf1ad7](https://github.com/omega-pcf/04-mersenne-cr/commit/daf1ad735fc82c97f4a50b04da11acd33d977411))
+* **build:** skip csl validation when no csl file exists ([2cf3d3e](https://github.com/omega-pcf/04-mersenne-cr/commit/2cf3d3e243147a6414597009aef004ba34b59f4f))
+* **build:** skip the preprint notes when no csl file exists ([482cd23](https://github.com/omega-pcf/04-mersenne-cr/commit/482cd233a41519a094dc22c9a850f165a4b89ab9))
+* **build:** swap the pdf atomically after a successful compile ([bd2aaef](https://github.com/omega-pcf/04-mersenne-cr/commit/bd2aaefc3c2f0409192172785bee88cbd5c7e950))
+* **build:** validate the csl data against the official schema ([5d8b184](https://github.com/omega-pcf/04-mersenne-cr/commit/5d8b18473e83aad6ec86dea142d6c152f6279b40))
+* **keywords:** declare the printed keyword line and gate it against main.tex ([bcb4f8b](https://github.com/omega-pcf/04-mersenne-cr/commit/bcb4f8bd3429c4faf7ece4a293b174222c7be63e))
+* **release:** write the preprint version into the csl notes ([138ae34](https://github.com/omega-pcf/04-mersenne-cr/commit/138ae346a5de0267eedf3774a18a4a61e91bb208))
+* **typography:** port the witnessblock form to the family ([f333aa8](https://github.com/omega-pcf/04-mersenne-cr/commit/f333aa8b770ffaeea11f812b1eb1ccaeafec0fea))
+
+### Bug Fixes
+
+* **build:** derive the printed date from the content epoch ([33de985](https://github.com/omega-pcf/04-mersenne-cr/commit/33de9854a296fe8b6859cbef4cb189720995cb62))
+* **build:** find docker when the shell PATH has lost the system directories ([825d0d5](https://github.com/omega-pcf/04-mersenne-cr/commit/825d0d5c4067ea13b30eb73185c96b3fb78c335e))
+* **build:** keep the versioned pdf when the metadata sync purges the tree ([56c964c](https://github.com/omega-pcf/04-mersenne-cr/commit/56c964c3b7bc4966b6d9c04dc95c91b6cfdfa791))
+* **build:** retry a spawn-level latexmk failure and name its cause ([97b69cb](https://github.com/omega-pcf/04-mersenne-cr/commit/97b69cbc20f6aa239b8449462bd2595e1c975ca8))
+* **citations:** use article for preprints per csl appendix iii ([fe9d57e](https://github.com/omega-pcf/04-mersenne-cr/commit/fe9d57e34296a594c824cecd93c982b51887a026))
+* **frontmatter:** drop the verification clause from the title ([33b49dd](https://github.com/omega-pcf/04-mersenne-cr/commit/33b49dd2581848969c27a3e82fa59ff5072f0649))
+* **frontmatter:** state the certified derivations and the recomputed numerics ([6250eef](https://github.com/omega-pcf/04-mersenne-cr/commit/6250eef1a7a803ee6e1f5311d1985eeda640dfb8))
+* **paper:** state the certification instead of proving in lean ([17fd7e0](https://github.com/omega-pcf/04-mersenne-cr/commit/17fd7e0dcc94b259e6612d542e19a5d9a49ff694))
+* **release:** date the release artifact by the release commit ([a0d614b](https://github.com/omega-pcf/04-mersenne-cr/commit/a0d614b09a8926ff3006f69674ac8b5dc2c17990))
+* **release:** point the preprint notes at the canonical citation keys ([536fd9b](https://github.com/omega-pcf/04-mersenne-cr/commit/536fd9bc971eca0d9385a0b5f9fb87141ee057c8))
+* **witness:** execute beta option A ([23cd761](https://github.com/omega-pcf/04-mersenne-cr/commit/23cd761eecb3eb9450d2b52f85291e6503f5f01e))
+
 ## [0.4.0](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.3.20...v0.4.0) (2026-11-28)
 
 ### Features
