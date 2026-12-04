@@ -18,3 +18,9 @@ claims. `scripts/tests/preprint-notes.test.ts` — a family-shared file, pinned 
 the concept DOI decides whatever the key is called, the key list is the fallback
 only when `package.json` has no `metadata.doi`, and a second pass is
 byte-identical (`--check` then reports `up to date`).
+
+That file is the **only** home of the preprint-notes contract. The pytest module
+that used to mirror it (`tests/test_preprint_notes.py`, nine cases) was retired
+once its assertions were shown to be a subset of the harness: with the guard
+inverted, the TypeScript file fails, so nothing the pytest copy guaranteed is
+lost by its absence from `tests/`.
