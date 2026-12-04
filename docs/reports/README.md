@@ -100,4 +100,6 @@ evidence and the method.>
 
 ## Reports of this repository
 
-*(none yet — the first report of this repository will be indexed here.)*
+| id | title | status | date | file |
+|---|---|---|---|---|
+| `PEND-04` | Title clause removed and abstract reworded (Lean certifies, the manuscript proves) | applied | 2026-12-03 | `20261203_PEND-04_title_and_abstract.md` |
