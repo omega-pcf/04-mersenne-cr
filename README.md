@@ -1,4 +1,4 @@
-# Simultaneous Identities of the Golden Ratio and Euler's Identity over the Known Mersenne Prime Exponents, with Derivations Certified in Lean 4 and Every Numerical Claim Recomputed by a Test
+# Simultaneous Identities of the Golden Ratio and Euler's Identity over the Known Mersenne Prime Exponents
 
 <!-- selfcite:begin id="badge" -->
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21681394.svg)](https://doi.org/10.5281/zenodo.21681394)
