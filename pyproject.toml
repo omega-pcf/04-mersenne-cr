@@ -1,5 +1,5 @@
 [project]
-name = "01-hilbert-polya"
+name = "04-mersenne-cr"
 version = "0.5.0"
 description = "Add your description here"
 readme = "README.md"
