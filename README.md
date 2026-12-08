@@ -96,7 +96,7 @@ pnpm run build:full
 ```
 
 > [!IMPORTANT]
-> - **Metadata Flow**: `citation.csl.json` provides the source references, which are synchronized into `src/bibliography.bib`, `CITATION.cff`, and `.zenodo.json` during the build.
+> - **Metadata Flow**: `package.json` (identity) and `citation.csl.json` (references) are the two hand-edited metadata sources; the build derives `CITATION.cff` and `.zenodo.json` from both, and `src/bibliography.bib` from `citation.csl.json`.
 > - **Figures**: Assets are generated automatically; manual execution of `pnpm run generate:figures` is only required for auditing specific components.
 > - **Verification**: While `build` produces the documentation artifacts, formal proof verification must be executed via `pnpm run verify`.
 
