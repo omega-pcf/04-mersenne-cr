@@ -1,6 +1,6 @@
 {
   "name": "@omega-pcf/04-mersenne-cr",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Simultaneous identities of the golden ratio and Euler's identity over the known Mersenne prime exponents",
   "metadata": {
     "citationKey": "Gonzalez2026MersenneCR",

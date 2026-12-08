@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.6.0](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.5.0...v0.6.0) (2026-12-08)
+
+### Features
+
+* **dataplane:** adopt the one-way data model (SPEC-006 phase 0) ([06e7929](https://github.com/omega-pcf/04-mersenne-cr/commit/06e7929feeb40b70ff9c19d250cabb272ada0a55))
+* **release:** guard the published artifacts against the tag, locally ([0ba77e4](https://github.com/omega-pcf/04-mersenne-cr/commit/0ba77e456344e00afbcd19c775ba3c5309d1571d))
+
+### Bug Fixes
+
+* **figures:** pin the figure epoch so a release cannot drift the artifacts ([f45e018](https://github.com/omega-pcf/04-mersenne-cr/commit/f45e018440d619f80385c39dad350f09b4fee52f))
+* **manifest:** validate the exclusion registry and name the whole family ([7274d0f](https://github.com/omega-pcf/04-mersenne-cr/commit/7274d0f1e21df0fe555095c87fa731ddd61a7d2e))
+* **paper:** date the page from the first Zenodo deposit ([ab34a53](https://github.com/omega-pcf/04-mersenne-cr/commit/ab34a53c7551e44099a6829c8f14c7d6aa49f06d))
+* **project:** name the pyproject after its own repository ([135127c](https://github.com/omega-pcf/04-mersenne-cr/commit/135127c2e0e976e57f69f50143a516733e3a33fa))
+* **release:** run non-interactive by design and keep the config loadable ([93718db](https://github.com/omega-pcf/04-mersenne-cr/commit/93718db8a0e5fea8d2c739ce1c99b3053ced39db))
+* **typography:** keep the scope note of a witness block out of the mark's colour ([c0ecf8d](https://github.com/omega-pcf/04-mersenne-cr/commit/c0ecf8dfe3d57fe90ceb802646fc331b2ee1b2fc))
+
 ## [0.5.0](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.4.0...v0.5.0) (2026-12-04)
 
 ### Features
