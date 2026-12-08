@@ -9,7 +9,7 @@ and the family style guide as it applies here.
 docs/
 ├── README.md          # This file
 ├── architecture.md    # Release system architecture
-├── citations.md       # CSL single-source citation pipeline (§1–§7)
+├── citations.md       # two-raw-file citation pipeline (§1–§7) + witness index (§8)
 ├── counts.md          # Generated counts ledger (pnpm run counts; never edited by hand)
 ├── figures.md         # Deterministic figure pipeline
 ├── installation.md    # Prerequisites and setup
@@ -19,7 +19,7 @@ docs/
 ├── usage.md           # Build, release, commit and version conventions (semver + Zenodo)
 ├── witness-contract.md # The single living norm: rationale, standard (§6) and wave-brief shape (§10)
 ├── witness-decisions.md # The family ledger: one row per question, open and ruled
-├── witness-inventory.md # This repository's census of marks, generated from a measurement
+├── generated/witness-inventory.md # This repository's census of marks, generated from a measurement
 └── reports/           # Specific, repository-tied reports (dated, id'd)
     └── README.md      # Reports convention (template) + index of this repository's reports
 ```
@@ -27,7 +27,7 @@ docs/
 ## Contents
 
 - **architecture.md**: Tech stack, execution flow, reproducibility measures, scripts structure.
-- **citations.md**: How `citation.csl.json` drives the bibliography, CITATION.cff and .zenodo.json
+- **citations.md**: How `package.json` and `citation.csl.json` drive the bibliography, CITATION.cff and .zenodo.json
   (§1–§7); §8 is an index: it points to the family standard in `witness-contract.md` §6.
   This repository renders no witness marks, so nothing of it is applied here.
 - **counts.md**: The measured counts of this repository — the Lean source statistics of
@@ -41,7 +41,7 @@ docs/
   doctrine D1–D7 (§13); the TeX/proofreading pipeline with its cited sources (§14). Generic across
   the family: this repository's own conventions are linked, never copied — `style/grammar.md` and
   `reports/` are propagated here (local links), while `witness-contract.md` carries the family's
-  witness standard and rationale, byte-identical with its five copies; this repository has no
+  witness standard and rationale, byte-identical with its six copies; this repository has no
   witness system to apply it to.
 - **style/grammar.md**: The grammar and usage rules extracted from `style-guide.md` §1.5 —
   language-neutral, worked in Spanish, English, French and Italian, with the RAE-checked Spanish
@@ -54,7 +54,7 @@ docs/
   wave brief (§10). Carried byte-identically and manifest-pinned; this repository renders no
   witness marks, so nothing in it is applied here.
   **witness-decisions.md** is the decision ledger, one row per question (a count is never a
-  row); **witness-inventory.md** is this repository's generated census of marks.
+  row); **generated/witness-inventory.md** is this repository's generated census of marks.
 - **reports/**: Specific reports — per-site inventories, decision logs, verdict tables and
   incidents. The convention (naming, ISO header, index format) and the index of this repository's
   reports are in `reports/README.md`; this repository has no report yet.

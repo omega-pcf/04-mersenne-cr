@@ -93,6 +93,7 @@ Or for full build with figures:
 
 ```bash
 pnpm run build:full
+pnpm metadata      # metadata only: re-render CITATION.cff + .zenodo.json, no LaTeX
 ```
 
 > [!IMPORTANT]
