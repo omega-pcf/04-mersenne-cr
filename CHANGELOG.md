@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.1](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.6.0...v0.6.1) (2026-12-08)
+
+### Bug Fixes
+
+* **release:** guard the pyproject bump and relock uv.lock ([e533889](https://github.com/omega-pcf/04-mersenne-cr/commit/e533889c15d3ae0356e3eb5f2a7dba7561866ce5))
+
 ## [0.6.0](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.5.0...v0.6.0) (2026-12-08)
 
 ### Features
