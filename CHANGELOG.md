@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.7.0](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.6.1...v0.7.0) (2026-12-10)
+
+### Features
+
+* **deposit:** add the Figshare mirror dataplane (SPEC-006 phase 2) ([20f85b0](https://github.com/omega-pcf/04-mersenne-cr/commit/20f85b0935000a6875ce6478e363dcfd2e8801dd))
+* **deposit:** source the Dataverse contact email from package.json ([e92fab7](https://github.com/omega-pcf/04-mersenne-cr/commit/e92fab719bc9d90dd571738301e318c3f30eead1))
+
+### Bug Fixes
+
+* **deposit:** pin the live catalog hosts in the test ([4bfae1e](https://github.com/omega-pcf/04-mersenne-cr/commit/4bfae1e7a1737d329c8164d6cbbdb6e9c0f7cb1e))
+* **deposit:** point Harvard at omega-pcf and Recherche at its entrepot host ([cc4813c](https://github.com/omega-pcf/04-mersenne-cr/commit/cc4813cd5b864bfe913a35dda913fa456709998e))
+* **deposit:** read the Dataverse upload response in its real shape ([8bdd4e1](https://github.com/omega-pcf/04-mersenne-cr/commit/8bdd4e12a19b515e34f953af00922995e77fe5f7))
+* **deposit:** tolerate gated Dataverse endpoints instead of failing ([c5a3b17](https://github.com/omega-pcf/04-mersenne-cr/commit/c5a3b172e51bec60cbbb460874eb8b7b515c01d4))
+
 ## [0.6.1](https://github.com/omega-pcf/04-mersenne-cr/compare/v0.6.0...v0.6.1) (2026-12-08)
 
 ### Bug Fixes
