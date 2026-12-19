@@ -1,5 +1,6 @@
 cff-version: 1.2.0
-message: If you use this software, please cite it using these metadata.
+message: For the manuscript, cite the preferred-citation entry below; for this
+  software, cite the metadata in this file.
 title: Simultaneous identities of the golden ratio and Euler's identity over the
   known Mersenne prime exponents
 type: software
