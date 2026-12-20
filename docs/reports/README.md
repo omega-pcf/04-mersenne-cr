@@ -103,3 +103,4 @@ evidence and the method.>
 | id | title | status | date | file |
 |---|---|---|---|---|
 | `PEND-04` | Title clause removed and abstract reworded (Lean certifies, the manuscript proves) | applied | 2026-12-03 | `20261203_PEND-04_title_and_abstract.md` |
+| `CIT-001` | Registry verification of the 21 records: the propagation wave's live pass and its 9 findings | applied | 2026-12-20 | `20261220_CIT-001_registry_verification_propagation.md` |
