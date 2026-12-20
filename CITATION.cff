@@ -82,6 +82,7 @@ references:
     year: 2020
     issue: "32"
     journal: Revista Politécnica
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "111"
     type: article
     volume: "16"
@@ -100,7 +101,8 @@ references:
     year: 2021
     issue: "1"
     journal: JP Journal of Algebra, Number Theory and Applications
-    notes: arXiv:2104.04522
+    notes: "arXiv:2104.04522. Registry check: Crossref, 2026-12-20; discrepancy
+      reported (CIT-001)."
     publisher:
       name: Pushpa Publishing House
     start: "127"
@@ -121,7 +123,8 @@ references:
     issue: "12"
     journal: Comptes Rendus Mathématique
     notes: 'Also contains: "The scaling site", Comptes Rendus Mathématique 354
-      (2016), no. 1, 1--6.'
+      (2016), no. 1, 1--6. Registry check: Crossref, 2026-12-20; discrepancy
+      reported (CIT-001).'
     start: "971"
     type: article
     volume: "352"
@@ -133,6 +136,8 @@ references:
     year: 1837
     journal: Abhandlungen der Königlich Preussischen Akademie der Wissenschaften zu
       Berlin
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "45"
     type: article
   - authors:
@@ -142,6 +147,8 @@ references:
     date-published: 1934-01-01
     year: 1934
     journal: Bulletin de l'Académie des Sciences de l'URSS
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "623"
     type: article
     volume: "7"
@@ -158,6 +165,8 @@ references:
     date-published: 1996-01-01
     year: 1996
     journal: PrimeNet
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: website
   - authors:
       - family-names: Gödel
@@ -167,6 +176,8 @@ references:
     date-published: 1931-01-01
     year: 1931
     journal: Monatshefte für Mathematik und Physik
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "173"
     type: article
     volume: "38"
@@ -187,7 +198,8 @@ references:
       defended (acta, grade 4.3); repository category 'Tesis y Trabajos de
       Grado' (English: undergraduate thesis). The later Zenodo deposit 'Golden
       Prime Symmetry Theory' (2025-09-11, doi:10.5281/zenodo.17100303, typed
-      'journal article' by Zenodo) is a separate version."
+      'journal article' by Zenodo) is a separate version. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     institution:
       name: Universidad del Tolima
     type: thesis
@@ -197,6 +209,8 @@ references:
     title: Mathematical Thought from Ancient to Modern Times
     date-published: 1972-01-01
     year: 1972
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Oxford University Press
     type: book
@@ -212,6 +226,7 @@ references:
     year: 1930
     issue: "3"
     journal: Annals of Mathematics (2)
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "419"
     type: article
     volume: "31"
@@ -223,7 +238,8 @@ references:
     title: A formalization of the Gelfond–Schneider theorem
     date-published: 2026-01-01
     year: 2026
-    notes: arXiv:2603.24823
+    notes: "arXiv:2603.24823. Registry check: Crossref and DataCite, 2026-12-20; no
+      DOI record (negative title search)."
     type: article
   - authors:
       - family-names: Manin
@@ -232,6 +248,8 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Astérisque
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "121"
     type: article
     volume: "228"
@@ -239,6 +257,8 @@ references:
       - family-names: The Mathlib Community
     title: The Lean Mathematical Library
     journal: Proceedings of CPP 2020
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-001)."
     start: "367"
     type: conference-paper
   - authors:
@@ -252,6 +272,7 @@ references:
     date-published: 1935-01-01
     year: 1935
     journal: Journal für die reine und angewandte Mathematik
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: "65"
     type: article
     volume: "172"
@@ -261,8 +282,9 @@ references:
     title: A decision method for elementary algebra and geometry
     date-published: 1948-01-01
     year: 1948
-    notes: RAND Corporation Report R-109. Second edition, University of California
-      Press, Berkeley, 1951.
+    notes: "RAND Corporation Report R-109. Second edition, University of California
+      Press, Berkeley, 1951. Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
     publisher:
       name: RAND Corporation
     type: book
@@ -273,6 +295,8 @@ references:
     date-published: 1957-01-01
     year: 1957
     journal: Colloque d'algèbre supérieure, Centre Belge de Recherches Mathématiques
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Établissement Ceuterick
     start: "261"
@@ -288,6 +312,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: Archai
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
     start: e02804
     type: article
     volume: "28"
@@ -297,6 +322,8 @@ references:
     title: Les mots et les choses
     date-published: 1966-01-01
     year: 1966
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -307,6 +334,8 @@ references:
     date-published: 1979-01-01
     year: 1979
     journal: Collected Papers
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Springer
     start: "244"
@@ -318,6 +347,8 @@ references:
     title: Sur les courbes algébriques et les variétés qui s'en déduisent
     date-published: 1948-01-01
     year: 1948
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Hermann
     type: book

@@ -20,7 +20,8 @@
     "volume": "58",
     "issue": "4",
     "page": "223--226",
-    "DOI": "10.1080/00029890.1951.11999664"
+    "DOI": "10.1080/00029890.1951.11999664",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "acevedo-2020",
@@ -43,7 +44,8 @@
     "volume": "16",
     "issue": "32",
     "page": "111--119",
-    "DOI": "10.33571/rpolitec.v16n32a10"
+    "DOI": "10.33571/rpolitec.v16n32a10",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "acevedo-2021",
@@ -70,7 +72,7 @@
     "DOI": "10.17654/nt052010127",
     "URL": "http://dx.doi.org/10.17654/NT052010127",
     "publisher": "Pushpa Publishing House",
-    "note": "arXiv:2104.04522"
+    "note": "arXiv:2104.04522. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "connes-consani-site",
@@ -97,7 +99,7 @@
     "volume": "352",
     "issue": "12",
     "page": "971--975",
-    "note": "Also contains: \"The scaling site\", Comptes Rendus Mathématique 354 (2016), no. 1, 1--6.",
+    "note": "Also contains: \"The scaling site\", Comptes Rendus Mathématique 354 (2016), no. 1, 1--6. Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001).",
     "DOI": "10.1016/j.crma.2014.07.009"
   },
   {
@@ -118,7 +120,8 @@
       ]
     },
     "container-title": "Abhandlungen der Königlich Preussischen Akademie der Wissenschaften zu Berlin",
-    "page": "45--81"
+    "page": "45--81",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "gelfond",
@@ -139,7 +142,8 @@
     },
     "container-title": "Bulletin de l'Académie des Sciences de l'URSS",
     "volume": "7",
-    "page": "623--634"
+    "page": "623--634",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "gimps",
@@ -164,7 +168,8 @@
         ]
       ]
     },
-    "URL": "https://www.mersenne.org/primes/"
+    "URL": "https://www.mersenne.org/primes/",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "godel-1931",
@@ -185,7 +190,8 @@
     },
     "container-title": "Monatshefte für Mathematik und Physik",
     "volume": "38",
-    "page": "173--198"
+    "page": "173--198",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "grisales",
@@ -207,7 +213,7 @@
     },
     "publisher": "Universidad del Tolima",
     "URL": "https://repository.ut.edu.co/entities/publication/8f90e22e-d00a-4341-ac57-651b89ae0f01",
-    "note": "Trabajo de grado, Facultad de Ciencias, Programa de Matemáticas con Énfasis en Estadística, Ibagué; directed by Arnold Oostra van Noppen; defended (acta, grade 4.3); repository category 'Tesis y Trabajos de Grado' (English: undergraduate thesis). The later Zenodo deposit 'Golden Prime Symmetry Theory' (2025-09-11, doi:10.5281/zenodo.17100303, typed 'journal article' by Zenodo) is a separate version."
+    "note": "Trabajo de grado, Facultad de Ciencias, Programa de Matemáticas con Énfasis en Estadística, Ibagué; directed by Arnold Oostra van Noppen; defended (acta, grade 4.3); repository category 'Tesis y Trabajos de Grado' (English: undergraduate thesis). The later Zenodo deposit 'Golden Prime Symmetry Theory' (2025-09-11, doi:10.5281/zenodo.17100303, typed 'journal article' by Zenodo) is a separate version. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "kline-1972",
@@ -227,7 +233,8 @@
       ]
     },
     "publisher": "Oxford University Press",
-    "publisher-place": "New York"
+    "publisher-place": "New York",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "lehmer",
@@ -250,7 +257,8 @@
     "volume": "31",
     "issue": "3",
     "page": "419--448",
-    "DOI": "10.2307/1968235"
+    "DOI": "10.2307/1968235",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "karatarakis-wiedijk",
@@ -273,7 +281,7 @@
         ]
       ]
     },
-    "note": "arXiv:2603.24823"
+    "note": "arXiv:2603.24823. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "manin-1995",
@@ -294,7 +302,8 @@
     },
     "container-title": "Astérisque",
     "volume": "228",
-    "page": "121--163"
+    "page": "121--163",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "mathlib",
@@ -306,7 +315,8 @@
     ],
     "title": "The Lean Mathematical Library",
     "container-title": "Proceedings of CPP 2020",
-    "page": "367--381"
+    "page": "367--381",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "schneider",
@@ -328,7 +338,8 @@
     "container-title": "Journal für die reine und angewandte Mathematik",
     "volume": "172",
     "page": "65--69",
-    "DOI": "10.1515/crll.1935.172.70"
+    "DOI": "10.1515/crll.1935.172.70",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "tarski-1948",
@@ -349,7 +360,7 @@
     },
     "publisher": "RAND Corporation",
     "publisher-place": "Santa Monica",
-    "note": "RAND Corporation Report R-109. Second edition, University of California Press, Berkeley, 1951."
+    "note": "RAND Corporation Report R-109. Second edition, University of California Press, Berkeley, 1951. Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "tits-1957",
@@ -371,7 +382,8 @@
     "container-title": "Colloque d'algèbre supérieure, Centre Belge de Recherches Mathématiques",
     "publisher": "Établissement Ceuterick",
     "publisher-place": "Louvain",
-    "page": "261--289"
+    "page": "261--289",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "santos-vitruvio",
@@ -393,7 +405,8 @@
     "container-title": "Archai",
     "volume": "28",
     "page": "e02804",
-    "DOI": "10.14195/1984-249X_28_4"
+    "DOI": "10.14195/1984-249X_28_4",
+    "note": "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-001)."
   },
   {
     "id": "foucault-1966",
@@ -413,7 +426,8 @@
       ]
     },
     "publisher": "Gallimard",
-    "publisher-place": "Paris"
+    "publisher-place": "Paris",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "weil-1940",
@@ -435,7 +449,8 @@
     "container-title": "Collected Papers",
     "volume": "I",
     "publisher": "Springer",
-    "page": "244--255"
+    "page": "244--255",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   },
   {
     "id": "weil-1948",
@@ -455,6 +470,7 @@
       ]
     },
     "publisher": "Hermann",
-    "publisher-place": "Paris"
+    "publisher-place": "Paris",
+    "note": "Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
   }
 ]
