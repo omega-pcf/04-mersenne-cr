@@ -104,3 +104,32 @@ rejection quoted in the pass's own table), clause
   family-wide.
 - `08-sp-clock` `docs/reports/20261220_CIT-002_61_record_registry_verification.md`
   — the first application of the process.
+
+
+---
+
+## Addendum (2026-12-21) — MATERIAL fixes applied
+
+Applied on branch `wave/cit-material` under the operator's ruling on the
+triage `CIT_TRIAGE_20261221`: every MATERIAL row of that triage is applied,
+the `type` rows included at the triage's medium confidence, one rejection
+noted below. The rows of this report stay untouched as the snapshot of the
+pass; this section records the settlement.
+
+| key | field | before | after | authority |
+|---|---|---|---|---|
+| `schneider` | DOI | `10.1515/crll.1935.172.70` | `10.1515/crll.1935.172.65` | Crossref, 2026-12-21 (Part I, pp 65-69 — the article the record cites by title and pages) |
+| `santos-vitruvio` | issued | `2019` | `2020` | Crossref 10.14195/1984-249X_28_4 |
+
+Both records keep their `Registry check: Crossref, …; discrepancy reported
+(CIT-001).` clause: it still names the owning register and the report that
+itemised the finding.
+
+Derived artifacts were regenerated with `pnpm run metadata`
+(`src/bibliography.bib` and `CITATION.cff` follow the records; `.zenodo.json`
+moves only in the reference and related-identifier lines these records drive
+and is byte-identical across regeneration runs). Gates after the edit:
+`csl:check`, `csl:verify`, `selfcitations:check`, `preprint-notes:check`
+(where the repository carries it), `type-check`, `test:build` and the full
+`validate`. Nothing was pushed; the work is a local `--no-ff` merge of
+`wave/cit-material`.
