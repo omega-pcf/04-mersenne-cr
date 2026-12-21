@@ -1,0 +1,717 @@
+{
+ "counts": {
+  "equations": 4,
+  "imported": 0,
+  "nodes": 27,
+  "own": 23,
+  "per_state": {
+   "abierto": 0,
+   "lean": 0,
+   "literatura": 0,
+   "numerico": 0,
+   "sin_declarar": 27
+  },
+  "sin_declarar": 27,
+  "sin_etiqueta": 0,
+  "statements": 23
+ },
+ "header": {
+  "generated_by": "scripts/generate/claims.py@1.0.0",
+  "inputs": {
+   "main.tex": "289be48cd79fab23dc3e3d83d90e3db4e1fab16996adbd2dc79e5c7bfe3116e6",
+   "package.json": "2b57c3026130132343fc07a5f375433e81c2654e521a76f384f8e20369cc3134",
+   "src/chapters/01-introduction.tex": "b4d4c01f07c1e854640084d9b226e8439b3100ce76d24ce802afb9f083c9d94e",
+   "src/chapters/02-universal-identity.tex": "c2e471115eb8d419201320571c2ad0404742d87f4393991334caec40876aa85c",
+   "src/chapters/03-factor-three.tex": "ec951aae74a66fafcfc14845439315ace0023355428bf6dceac318907c313401",
+   "src/chapters/04-fibonacci-splitting.tex": "ae236c8d0fe1390a26c3df733965a87db2a9dd02143d4aae6e0cf575c085a223",
+   "src/chapters/05-reciprocal-turn.tex": "0fce7c8aad01f84fef3f0d70e40a9986c7b3eb9ab758535efd43ee653d16ac0a",
+   "src/chapters/06-discussion.tex": "2d49b550e33b8a67fd37fba76c85629ca0c5b27c9b2276dd4bad65bdaaa4cfbd",
+   "src/chapters/07-formal-verification.tex": "31a98f6e31e16558662e085cd10eb59ebbefcd0f55bc2344a7323f3f52e24666",
+   "src/chapters/08-closing-remark.tex": "7ca9c8e531766fb0538f218baf99b018908419543371bb16e714d9592cd681af",
+   "src/chapters/09-ai-statement.tex": "e628573247d3e5b5e3bd05b6490ceab9cc288d4e93b2a2c8f0bf14e1121cdcd2",
+   "src/chapters/acknowledgments.tex": "d393cfc30c54f3b205af7a9e3d54ac20a123b0ab0a9d523d5ad818dc892f8175",
+   "src/chapters/disclosure.tex": "8bf2a22a709d74689f27b87e4b19622a9146aa3aa4d255ad54e95b1cfc527afc"
+  },
+  "schema": "omega-pcf/claims@1"
+ },
+ "nodes": [
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:euler",
+   "extracto": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
+   "id": "04-mersenne-cr:eq:euler",
+   "localizacion": {
+    "archivo": "src/chapters/01-introduction.tex",
+    "lineas": [
+     48,
+     50
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:coincidence-intro",
+   "extracto": "A single $\\golden$ satisfies simultaneously the following twelve identities, inclusions, and identifications, organised by the canonical structure they inhabit: \\smallskip \\noindent\\emph{In the comple",
+   "id": "04-mersenne-cr:thm:coincidence-intro",
+   "localizacion": {
+    "archivo": "src/chapters/01-introduction.tex",
+    "lineas": [
+     231,
+     292
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:golden-turn",
+   "extracto": "\\golden^{\\lambda_{\\log}} \\;=\\; 2,",
+   "id": "04-mersenne-cr:eq:golden-turn",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     23,
+     25
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "def:sigma",
+   "extracto": "$\\sigma\\colon\\mathbb{R}\\to\\mathbb{R},\\;\\sigma(p):=p\\,\\lambda_{\\log}-\\log_{\\golden}3.$",
+   "id": "04-mersenne-cr:def:sigma",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     31,
+     33
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "definicion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:universal",
+   "extracto": "For every $p\\in\\mathbb{R}$, $\\quad 3\\,\\golden^{\\sigma(p)} \\;=\\; 2^{p}$.",
+   "id": "04-mersenne-cr:thm:universal",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     35,
+     37
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "lem:binary",
+   "extracto": "$\\golden^{\\lambda_{\\log}} = 2$.",
+   "id": "04-mersenne-cr:lem:binary",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     46,
+     48
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "lema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "lem:ternary",
+   "extracto": "$\\golden^{\\log_{\\golden} 3} = 3$.",
+   "id": "04-mersenne-cr:lem:ternary",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     55,
+     57
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "lema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:unique",
+   "extracto": "For each $p\\in\\mathbb{R}$, $\\sigma(p)$ is the only real~$\\sigma$ such that $3\\golden^{\\sigma}=2^{p}$.",
+   "id": "04-mersenne-cr:thm:unique",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     79,
+     82
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:ratio-main",
+   "extracto": "For every pair $(p,q)\\in\\mathbb{R}^{2}$, \\[ \\frac{2^{q}}{2^{p}} \\;=\\; \\golden^{(q-p)\\lambda_{\\log}}. \\] Specialised to the GIMPS list, for every pair $(p_{i},p_{j})\\in\\{p_{1},\\ldots,p_{52}\\}^{2}$, \\[ ",
+   "id": "04-mersenne-cr:thm:ratio-main",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     92,
+     102
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "cor:51",
+   "extracto": "For each $p\\in\\{p_{1},\\ldots,p_{52}\\}$, the unique real~$\\sigma$ with $3\\golden^{\\sigma}=2^{p}$ is $\\sigma=\\sigma(p_{i})$; moreover the indices satisfy $\\sigma(p_{1})<\\cdots<\\sigma(p_{52})$. Lean: \\co",
+   "id": "04-mersenne-cr:cor:51",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     139,
+     145
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "cor:inverse",
+   "extracto": "Equivalently, $\\sigma(p)=\\log_{\\golden}(2^{p}/3)$ for every $p\\in\\mathbb{R}$. Lean: \\code{sigma\\_mersenne\\_eq\\_logb}.",
+   "id": "04-mersenne-cr:cor:inverse",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     160,
+     163
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "cor:linear-independence",
+   "extracto": "\\label{cor:linear-independence} For every nonzero integer $p$, $\\sigma(p)$ is transcendental over~$\\mathbb{Q}$. In particular, the 52 values $\\{\\sigma(p_{1}),\\ldots,\\sigma(p_{52})\\}\\subset\\mathbb{R}$ ",
+   "id": "04-mersenne-cr:cor:linear-independence",
+   "localizacion": {
+    "archivo": "src/chapters/02-universal-identity.tex",
+    "lineas": [
+     189,
+     196
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:concentration-main",
+   "extracto": "For every prime~$p$, $\\;\\Mp\\bmod 20 \\in \\{3,7,11\\}$, a subset of cardinality~$3=M_{2}$ of the eight residue classes $\\Ztwenty=\\{1,3,7,9,11,13,17,19\\}$. Lean: \\code{mersenne\\_concentration\\_general}.",
+   "id": "04-mersenne-cr:thm:concentration-main",
+   "localizacion": {
+    "archivo": "src/chapters/03-factor-three.tex",
+    "lineas": [
+     4,
+     9
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:three-main",
+   "extracto": "The natural number~$3$ admits simultaneously the three identifications \\[ 3 \\;=\\; M_{2}=2^{2}-1 \\;=\\; \\bigl|\\{3,7,11\\}\\bigr|. \\]",
+   "id": "04-mersenne-cr:thm:three-main",
+   "localizacion": {
+    "archivo": "src/chapters/03-factor-three.tex",
+    "lineas": [
+     48,
+     53
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:pentagon",
+   "extracto": "\\golden \\;=\\; 2\\cos(\\pi/5) \\;=\\; \\zeta_{10}+\\zeta_{10}^{-1}, \\qquad \\zeta_{10} := e^{i\\pi/5},",
+   "id": "04-mersenne-cr:eq:pentagon",
+   "localizacion": {
+    "archivo": "src/chapters/03-factor-three.tex",
+    "lineas": [
+     81,
+     84
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:euler-connector",
+   "extracto": "A single $\\golden$ satisfies simultaneously the following twelve identities, inclusions, and identifications in their respective canonical structures: \\begin{enumerate}[topsep=0pt,itemsep=0.1em,leftma",
+   "id": "04-mersenne-cr:thm:euler-connector",
+   "localizacion": {
+    "archivo": "src/chapters/03-factor-three.tex",
+    "lineas": [
+     128,
+     171
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:characterization",
+   "extracto": "The equation $3\\,\\golden^{\\sigma}=2^{p}$ in the unknown $\\sigma\\in\\mathbb{R}$ carries four determinations, each fixed independently of it, and they hold simultaneously: \\begin{enumerate} \\item[\\textup",
+   "id": "04-mersenne-cr:thm:characterization",
+   "localizacion": {
+    "archivo": "src/chapters/03-factor-three.tex",
+    "lineas": [
+     264,
+     280
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "eq:binet",
+   "extracto": "\\alpha^{\\,n+1} = F_{n+1}\\,\\alpha + F_{n}.",
+   "id": "04-mersenne-cr:eq:binet",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     22,
+     24
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "ecuacion",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:fib-main",
+   "extracto": "For every prime $q\\neq2,5$, \\[ F_{q}\\;\\equiv\\;(q/5)\\pmod{q}, \\] with value $+1$ in the split case and $-1$ in the inert case. \\emph{Lean:} \\code{fibonacci\\_splitting\\_general}.",
+   "id": "04-mersenne-cr:thm:fib-main",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     41,
+     48
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "lem:fib-split",
+   "extracto": "Let $q\\neq2,5$ be prime with $(q/5)=+1$. Then $X^{2}-X-1$ has a root $\\alpha\\in\\mathbb{F}_{q}$, and $F_{q}\\equiv 1\\pmod{q}$. \\emph{Lean:} \\code{fib\\_split\\_case}.",
+   "id": "04-mersenne-cr:lem:fib-split",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     50,
+     54
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "lema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "lem:fib-inert",
+   "extracto": "Let $q\\neq2,5$ be prime with $(q/5)=-1$. Then $X^{2}-X-1$ is irreducible over~$\\mathbb{F}_{q}$, the Frobenius $x\\mapsto x^{q}$ of $\\mathbb{F}_{q^{2}}=\\mathbb{F}_{q}[X]/(X^{2}-X-1)$ exchanges the two r",
+   "id": "04-mersenne-cr:lem:fib-inert",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     74,
+     80
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "lema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "thm:residue-split",
+   "extracto": "Let~$p$ be a prime with $\\Mp$ also prime, $\\Mp\\neq2,5$. Then $\\Mp\\bmod20\\in\\{3,7,11\\}$, and \\[ \\Mp\\equiv11\\Rightarrow F_{\\Mp}\\equiv+1\\ (\\text{split}), \\qquad \\Mp\\bmod20\\in\\{3,7\\}\\Rightarrow F_{\\Mp}\\eq",
+   "id": "04-mersenne-cr:thm:residue-split",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     114,
+     124
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "teorema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "cor:split-from-p",
+   "extracto": "Let $\\Mp$ be a Mersenne prime. Its splitting type in $\\mathbb{Q}(\\sqrt5)$ is determined by $p\\bmod4$: \\[ p\\equiv1\\!\\!\\pmod4\\ \\Rightarrow\\ \\text{split}, \\qquad p\\equiv3\\!\\!\\pmod4\\ \\text{or}\\ p=2\\ \\Righ",
+   "id": "04-mersenne-cr:cor:split-from-p",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     201,
+     210
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "prop:rank-inert",
+   "extracto": "For a Mersenne prime $\\Mp\\neq5$, \\[ \\Mp\\mid F_{\\Mp+1} \\;\\iff\\; \\Mp\\ \\text{is inert in }\\mathbb{Q}(\\sqrt5) \\;\\iff\\; p\\equiv3\\!\\!\\pmod4\\ \\text{or}\\ p=2. \\] \\emph{Lean:} \\code{mersenne\\_rank\\_iff\\_inert}",
+   "id": "04-mersenne-cr:prop:rank-inert",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     226,
+     236
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "cor:joint",
+   "extracto": "For a Mersenne prime $\\Mp$, the exponent residue $p\\bmod4$ fixes the triple (residue class modulo~$20$, splitting type in $\\mathbb{Q}(\\sqrt5)$, Fibonacci sign $F_{\\Mp}\\bmod\\Mp$) at once: \\[ \\begin{ali",
+   "id": "04-mersenne-cr:cor:joint",
+   "localizacion": {
+    "archivo": "src/chapters/04-fibonacci-splitting.tex",
+    "lineas": [
+     254,
+     278
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "lem:inverse-turn",
+   "extracto": "$\\golden^{-\\lambda_{\\log}}=\\tfrac12$.",
+   "id": "04-mersenne-cr:lem:inverse-turn",
+   "localizacion": {
+    "archivo": "src/chapters/05-reciprocal-turn.tex",
+    "lineas": [
+     15,
+     17
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "lema",
+   "titulo": null
+  },
+  {
+   "capa_E": {
+    "lean_nombrado": [],
+    "lean_propio": []
+   },
+   "estado": {
+    "attest": null,
+    "marca_original": null,
+    "traducido": "sin_declarar"
+   },
+   "etiqueta": "cor:reciprocal-node",
+   "extracto": "The reciprocal turn $\\golden^{-\\lambda_{\\log}}=\\tfrac12$ is the value of the universal identity~(v) (\\Cref{thm:universal}) at $p=-1$.",
+   "id": "04-mersenne-cr:cor:reciprocal-node",
+   "localizacion": {
+    "archivo": "src/chapters/05-reciprocal-turn.tex",
+    "lineas": [
+     25,
+     28
+    ]
+   },
+   "pagina": null,
+   "pagina_fuente": "sin fuente",
+   "tipo_de_nodo": "corolario",
+   "titulo": null
+  }
+ ],
+ "repository": "04-mersenne-cr",
+ "root": "main.tex",
+ "sin_etiqueta": []
+}

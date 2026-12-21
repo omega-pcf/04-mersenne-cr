@@ -51,6 +51,7 @@
   "scripts": {
     "type-check": "tsc --noEmit",
     "figures": "pnpm run generate:figures",
+    "generate:claims": "uv run python scripts/generate/claims.py",
     "generate:figures": "bash scripts/figures/build.sh",
     "generate:types": "pnpm exec tsx scripts/generate_types.ts",
     "verify:py": "if [ -d tests ]; then uv run pytest tests/ -q -m 'not slow'; else echo 'tests/ absent \u2014 verify:py skipped (F7)'; fi",
